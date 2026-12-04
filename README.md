@@ -254,3 +254,13 @@ Assistant, voix et état : `POST /api/chat` · `GET /api/conversations/:id` · `
 * Le contrôle des noms propres par la Vérification est heuristique (mots capitalisés hors début de phrase) : il peut écarter par prudence une proposition légitime, jamais en accepter une qui modifie un chiffre ou une date.
 * GROT et les modifications ciblées sont des requêtes synchrones : leur pipeline est renvoyé avec la réponse, sans suivi en direct ; l’annulation se fait en interrompant la requête.
 * La réorganisation globale reste limitée à 60 000 caractères.
+* ## 📚 Documentation
+
+The technical report provides detailed information about the DocuHero project, including its architecture, technologies, implementation, and features.
+
+📄 [Read the Technical Report (PDF)](documentation/DocuHero_Technical_Report.pdf)
+
+## 🎥 Demo
+
+▶️ [Watch the Project Demo](demo/DocuHero_Demo.mp4)
+
