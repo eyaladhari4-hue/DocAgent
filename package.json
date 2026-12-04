@@ -1,0 +1,24 @@
+{
+  "name": "docagent",
+  "private": true,
+  "version": "1.0.0",
+  "description": "DocAgent / DocuHero — plateforme d’intelligence documentaire",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,magenta \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build -w server && npm run build -w web",
+    "start": "npm run start -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
+    "test": "npm run test -w server && npm run test -w web",
+    "test:live": "npm run test:live -w server",
+    "lint": "oxlint server/src server/tests web/src",
+    "check": "npm run typecheck && npm run lint && npm test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5",
+    "oxlint": "^1.96.0"
+  }
+}
