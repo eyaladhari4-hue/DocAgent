@@ -258,7 +258,7 @@ Assistant, voix et état : `POST /api/chat` · `GET /api/conversations/:id` · `
 
 The technical report provides detailed information about the DocuHero project, including its architecture, technologies, implementation, and features.
 
-📄 [Read the Technical Report (PDF)](documentation/DocuHero_Technical_Report.pdf)
+📄 [Read the Technical Report (PDF)](Rapport-technique-DocuHero-1-1.pdf)
 
 ## 🎥 Demo
 
